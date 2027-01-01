@@ -1,0 +1,801 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Beto Pescador — A sabedoria de navegar</title>
+<meta name="description" content="Uma homenagem em vida a José Alberto Ribeiro de Lima, Beto Pescador: sua inteligência, generosidade e capacidade de unir pessoas.">
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://andrepaz85.github.io/beto-pescador/">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Beto Pescador — Uma homenagem em vida">
+<meta property="og:description" content="Organizar, liderar, gerir, resistir, esperançar e celebrar. Viva Beto!">
+<meta property="og:url" content="https://andrepaz85.github.io/beto-pescador/">
+<meta property="og:image" content="https://andrepaz85.github.io/beto-pescador/beto-retrato.jpg">
+<meta property="og:image:secure_url" content="https://andrepaz85.github.io/beto-pescador/beto-retrato.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="2560">
+<meta property="og:image:height" content="1704">
+<meta property="og:image:alt" content="Retrato de Beto Pescador, José Alberto Ribeiro de Lima. Foto de Andressa Anholete/Oceana.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Beto Pescador — Uma homenagem em vida">
+<meta name="twitter:description" content="A sabedoria de navegar. Uma celebração de Beto.">
+<meta name="twitter:image" content="https://andrepaz85.github.io/beto-pescador/beto-retrato.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;0,9..144,900;1,9..144,400&family=Google+Sans+Code:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* Expressive · retrato humano e liderança comunitária · hero full-bleed em azul-atlântico profundo · epígrafe → 6 verbos (organizar, liderar, gerir, resistir, esperançar, celebrar) → foto pesca artesanal → vozes diretas → linha do tempo pelos verbos → foto aérea território → ancestralidade → fontes · Fraunces + Newsreader italic + Plus Jakarta Sans + Google Sans Code · paleta atlântica branca/petróleo com acento âmbar-areia · radius 0 · seis verbos estruturantes */
+
+:root {
+  --paper: #FFFFFF;
+  --hero-bg: #0B252C;
+  --hero-ink: #FFFFFF;
+  --hero-sub: #D6E7EB;
+  --ink: #0D1F24;
+  --ink2: #243C42;
+  --mute: #3D555C;
+  --hair: #C7D7DB;
+  --accent: #0E6B78;
+  --accent-text: #0A4F59;
+  --accent-2: #C27B29;
+  --accent-2-text: #7A470A;
+  --pad-x: clamp(24px, 10.4vw, 112px);
+  --sec: 96px;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  margin: 0;
+  padding: 0 var(--pad-x) 92px;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+.measure {
+  max-width: 66ch;
+}
+
+/* Hero Full-Bleed Band */
+.hero {
+  background: var(--hero-bg);
+  color: var(--hero-ink);
+  margin-inline: calc(-1 * var(--pad-x));
+  padding: 72px var(--pad-x) 56px;
+}
+
+.hero-inner {
+  max-width: 1180px;
+}
+
+.hero h1 {
+  font-family: 'Fraunces', Georgia, serif;
+  font-weight: 700;
+  font-size: clamp(42px, 6.2vw, 84px);
+  line-height: 1.04;
+  letter-spacing: -0.028em;
+  margin: 0 0 28px;
+  color: var(--hero-ink);
+  text-wrap: pretty;
+}
+
+.hero .deck {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: clamp(17px, 1.5vw, 21px);
+  line-height: 1.55;
+  color: var(--hero-sub);
+  max-width: 64ch;
+  margin: 0 0 40px;
+}
+
+.hero-figure {
+  margin: 0;
+}
+
+.img-wrap {
+  width: 100%;
+  overflow: hidden;
+  border-radius: 0;
+  background: #10323B;
+}
+
+.img-wrap img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 0;
+  object-fit: cover;
+}
+
+.hero-figure figcaption {
+  margin-top: 12px;
+  font-size: 13px;
+  line-height: 1.45;
+  color: var(--hero-sub);
+}
+
+/* Sections */
+.sec {
+  margin-top: var(--sec);
+}
+
+h2 {
+  font-family: 'Fraunces', Georgia, serif;
+  font-weight: 600;
+  font-size: clamp(32px, 3.6vw, 46px);
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  margin: 0 0 20px;
+  text-wrap: pretty;
+}
+
+h3 {
+  font-family: 'Fraunces', Georgia, serif;
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 1.2;
+  color: var(--ink);
+  margin: 0 0 10px;
+}
+
+p {
+  margin: 0 0 18px;
+  color: var(--ink2);
+  font-size: 16.5px;
+  line-height: 1.68;
+}
+
+a {
+  color: var(--accent-text);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+}
+
+/* Epigraph Pull Quote */
+.epigraph {
+  padding-top: 18px;
+  border-top: 2px solid var(--accent-2);
+  max-width: 820px;
+}
+
+.epigraph blockquote {
+  margin: 0;
+  font-family: 'Newsreader', Georgia, serif;
+  font-style: italic;
+  font-size: clamp(30px, 3.8vw, 48px);
+  line-height: 1.18;
+  letter-spacing: -0.015em;
+  color: var(--ink);
+}
+
+.epigraph cite {
+  display: block;
+  margin-top: 18px;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-style: normal;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--accent-2-text);
+}
+
+/* Six Verbs Open Grid (no boxes, hairlines only) */
+.verbs-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  column-gap: 40px;
+  row-gap: 48px;
+  margin-top: 40px;
+}
+
+.verb-item {
+  border-top: 2px solid var(--ink);
+  padding-top: 18px;
+}
+
+.verb-item.teal {
+  border-top-color: var(--accent);
+}
+
+.verb-item.amber {
+  border-top-color: var(--accent-2);
+}
+
+.verb-num {
+  font-family: 'Google Sans Code', monospace;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--accent-text);
+  display: block;
+  margin-bottom: 10px;
+}
+
+.verb-item.amber .verb-num {
+  color: var(--accent-2-text);
+}
+
+.verb-item h3 {
+  font-family: 'Fraunces', Georgia, serif;
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  margin: 0 0 12px;
+  color: var(--ink);
+}
+
+.verb-item p {
+  font-size: 15.5px;
+  line-height: 1.62;
+  margin: 0;
+  color: var(--ink2);
+}
+
+
+/* Formacao strip */
+.edu-strip {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 32px;
+  margin-top: 40px;
+  border-top: 1px solid var(--hair);
+  border-bottom: 1px solid var(--hair);
+  padding: 24px 0;
+}
+
+.edu-label {
+  font-family: 'Google Sans Code', monospace;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--accent-text);
+  display: block;
+  margin-bottom: 6px;
+}
+
+.edu-title {
+  font-family: 'Fraunces', Georgia, serif;
+  font-size: 21px;
+  font-weight: 600;
+  color: var(--ink);
+  margin: 0;
+  line-height: 1.3;
+}
+
+@media screen and (max-width: 680px) {
+  .edu-strip {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}
+
+/* Figures & Section Photos */
+figure.editorial-fig {
+  margin: 0;
+}
+
+.fig-title {
+  font-family: 'Fraunces', Georgia, serif;
+  font-weight: 600;
+  font-size: 21px;
+  line-height: 1.3;
+  color: var(--ink);
+  margin: 0 0 14px;
+}
+
+figure.editorial-fig figcaption {
+  margin-top: 12px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--mute);
+}
+
+/* Direct Quotes */
+.quotes-split {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 48px;
+  margin-top: 32px;
+}
+
+.quote-item {
+  border-left: 3px solid var(--accent);
+  padding-left: 24px;
+}
+
+.quote-item.secondary {
+  border-left-color: var(--accent-2);
+}
+
+.quote-topic {
+  font-weight: 700;
+  font-size: 14px;
+  color: var(--ink);
+  margin: 0 0 12px;
+}
+
+.quote-item blockquote {
+  margin: 0 0 14px;
+  font-family: 'Newsreader', Georgia, serif;
+  font-style: italic;
+  font-size: 20px;
+  line-height: 1.48;
+  color: var(--ink);
+}
+
+.quote-item cite {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-style: normal;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--mute);
+}
+
+/* Timeline */
+.timeline {
+  margin-top: 32px;
+  border-top: 1px solid var(--hair);
+}
+
+.tl-row {
+  display: grid;
+  grid-template-columns: 150px 140px minmax(0, 1fr);
+  gap: 24px;
+  padding: 24px 0;
+  border-bottom: 1px solid var(--hair);
+  align-items: start;
+}
+
+.tl-year {
+  font-family: 'Google Sans Code', monospace;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--ink);
+  padding-top: 3px;
+  white-space: nowrap;
+}
+
+.tl-verb {
+  font-family: 'Google Sans Code', monospace;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--accent-text);
+  padding-top: 4px;
+  white-space: nowrap;
+}
+
+.tl-verb.warm {
+  color: var(--accent-2-text);
+}
+
+.tl-body h3 {
+  font-family: 'Fraunces', Georgia, serif;
+  font-size: 22px;
+  font-weight: 600;
+  margin: 0 0 6px;
+  color: var(--ink);
+}
+
+.tl-body p {
+  margin: 0;
+  font-size: 15.5px;
+  line-height: 1.62;
+  max-width: 66ch;
+}
+
+/* Family Tribute */
+.family-split {
+  display: grid;
+  grid-template-columns: 4fr 8fr;
+  gap: 40px;
+  border-top: 2px solid var(--ink);
+  padding-top: 32px;
+  align-items: start;
+}
+
+.family-quote blockquote {
+  margin: 0 0 14px;
+  font-family: 'Newsreader', Georgia, serif;
+  font-style: italic;
+  font-size: clamp(22px, 2.3vw, 29px);
+  line-height: 1.38;
+  color: var(--ink);
+}
+
+.family-quote cite {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-style: normal;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--accent-text);
+}
+
+/* Sources */
+ol.sources-list {
+  margin: 20px 0 0;
+  padding-left: 22px;
+  max-width: 78ch;
+}
+
+ol.sources-list li {
+  margin-bottom: 12px;
+  font-size: 14.5px;
+  line-height: 1.55;
+  color: var(--ink2);
+}
+
+/* Responsive */
+@media screen and (max-width: 900px) {
+  .verbs-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 32px;
+  }
+
+  .tl-row {
+    grid-template-columns: 120px minmax(0, 1fr);
+    gap: 10px 20px;
+  }
+
+  .tl-verb {
+    grid-column: 1;
+    padding-top: 0;
+  }
+
+  .tl-body {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+  }
+}
+
+@media screen and (max-width: 680px) {
+  .verbs-grid,
+  .quotes-split,
+  .family-split {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .tl-row {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+
+  .tl-body {
+    grid-column: 1;
+    grid-row: auto;
+  }
+
+  .hero {
+    padding: 52px var(--pad-x) 40px;
+  }
+
+  .sec {
+    margin-top: 64px;
+  }
+}
+
+/* Print Rules (exact verbatim block from design guide) */
+@media print {
+  @page { size: A4; margin: 12mm 8mm; background: var(--paper, #fff); }
+  :root { --pad-x: 4mm; }
+  html, body { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { margin: 0 !important; padding: 0 var(--pad-x) !important; }
+  *:not(.img-wrap) { overflow: visible !important; }
+  * { white-space: normal !important; }
+  section, .sec, .sec-s { margin-top: 32px !important; }
+  table { display: table !important; width: 100% !important; max-width: 100% !important; table-layout: auto !important; border-collapse: collapse; font-size: 12px; }
+  thead { display: table-header-group; }
+  tfoot { display: table-row-group; }
+  th, td { overflow-wrap: break-word; padding: 6px 8px !important; }
+  img, svg { max-width: 100% !important; max-height: 185mm; height: auto; }
+  pre, code { white-space: pre-wrap !important; overflow-wrap: break-word; }
+  tr, li, dt, dd, img, svg, figure, blockquote, pre, article, section > div > div, section > div:has(> h2:last-child, > h3:last-child) { break-inside: avoid; }
+  h1, h2, h3, h4, h5, h6, dt, :first-child:has(+ h2, + h3, + h4) { break-after: avoid; break-inside: avoid; }
+  p { orphans: 3; widows: 3; }
+  main > :last-child, section:last-child, ol:last-child, ul:last-child, li:last-child { margin-bottom: 0 !important; }
+  .tl-row, .verbs-grid, .verb-item, .edu-strip, .quotes-split, .family-split { break-inside: avoid; }
+}
+
+/* Adaptação para o celular e para a homenagem audiovisual */
+html{scroll-behavior:smooth}
+.hero{padding-block:clamp(32px,5vw,72px)}
+.hero-inner{max-width:1220px;margin-inline:auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.03fr);gap:clamp(24px,5vw,72px);align-items:center}
+.hero h1{font-size:clamp(42px,5.2vw,78px);margin:0 0 22px}
+.hero-title-line{display:block;font-size:.51em;font-weight:500;letter-spacing:-.01em;margin-top:12px;line-height:1.18;color:#f1c886}
+.hero-kicker,.section-kicker{font-size:14px;letter-spacing:.08em;text-transform:uppercase;font-weight:700;margin:0 0 14px}
+.hero-kicker{color:#f1c886}
+.hero .deck{margin-bottom:26px;line-height:1.6}
+.hero-figure figcaption a{color:#f1c886}
+.hero-figure img{width:100%;height:auto}
+.watch-link{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 20px;background:#f4ce93;color:#12282f;text-decoration:none;font-size:16px;font-weight:700;border-radius:3px}
+.film{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,375px);align-items:center;gap:clamp(28px,7vw,96px);max-width:1000px;margin-inline:auto}
+.film-copy{max-width:560px}
+.section-kicker{color:var(--accent-text)}
+.film-note{font-size:14px;line-height:1.5;color:var(--mute)}
+.film-media{background:#12282f;border-radius:12px;overflow:hidden;max-width:375px;margin-inline:auto;width:100%;box-shadow:0 18px 42px #0b252c22}
+video{display:block;width:100%;height:auto;aspect-ratio:9/16;background:#102d34}
+.tribute-footer{margin-top:76px;padding:42px 0 0;border-top:2px solid var(--accent);max-width:780px}
+.tribute-footer h2{color:var(--accent-text)}
+.footer-note{font-size:14px;color:var(--mute)}
+@media(max-width:760px){
+ :root{--pad-x:20px;--sec:54px}
+ body{padding-bottom:48px}
+ .hero-inner{display:flex;flex-direction:column;gap:25px}
+ .hero-copy{order:1;width:100%}
+ .hero-figure{order:0;width:100%}
+ .hero{padding-top:18px;padding-bottom:32px}
+ .hero h1{font-size:clamp(37px,10vw,52px)}
+ .hero-title-line{font-size:.55em}
+ .hero-figure figcaption{margin-top:7px;font-size:12px}
+ .hero .deck{font-size:16px}
+ .film{grid-template-columns:1fr;gap:16px;margin-top:42px}
+ .film-copy h2{font-size:34px}
+ .film-media{max-width:375px}
+ .verb-item p,.tl-body p{font-size:16px}
+ .quote-item{padding-left:18px}
+ .sec{margin-top:54px}
+ .tl-verb{white-space:normal}
+ .sources-list a{overflow-wrap:anywhere}
+ .hero-kicker,.section-kicker{font-size:13px}
+}
+@media print{.film-media,.watch-link{display:none}.hero-inner{display:block}}
+
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div class="hero-copy">
+      <p class="hero-kicker">Uma homenagem em vida</p>
+      <h1>Beto Pescador<span class="hero-title-line">A sabedoria de navegar</span></h1>
+      <p class="deck">José Alberto Ribeiro de Lima. Tecnólogo em Gestão Ambiental, especialista em Negociação e Gestão de Conflito Organizacional, pescador e liderança. Uma homenagem à sua inteligência, à sua coragem e ao seu jeito de unir pessoas.</p>
+      <a class="watch-link" href="#filme">Assistir à homenagem</a>
+    </div>
+    <figure class="hero-figure">
+      <div class="img-wrap"><img src="beto-retrato.jpg" alt="Retrato de Beto Pescador, de camisa azul clara, olhando para a frente." width="2560" height="1704" fetchpriority="high"></div>
+      <figcaption>José Alberto Ribeiro de Lima — Beto Pescador. Fotografia: <a href="https://brasil.oceana.org/blog/so-organizados-seremos-ouvidos-e-teremos-o-espaco-merecido/" target="_blank" rel="noopener">Andressa Anholete/Oceana, 2023</a>.</figcaption>
+    </figure>
+  </div>
+</header>
+
+<main>
+  <section class="sec film" id="filme" aria-labelledby="film-title">
+    <div class="film-copy">
+      <p class="section-kicker">Retrato audiovisual</p>
+      <h2 id="film-title">A sabedoria de navegar</h2>
+      <p>Uma lembrança narrada pelo próprio Beto revela o ensinamento de seu pai: em meio a um temporal, aprender a reconhecer a proximidade da terra pelo movimento da jangada.</p>
+      <p>Essa capacidade de interpretar sinais, perceber desafios e encontrar caminhos inspira este retrato. Não apenas no mar.</p>
+      <p class="film-note">1 min 18 s · vídeo vertical · narração sintética em português · legendas incorporadas.</p>
+    </div>
+    <div class="film-media">
+      <video controls playsinline preload="metadata" poster="capa-filme.jpg" width="1080" height="1920" aria-label="Beto Pescador: A sabedoria de navegar">
+        <source src="beto-pescador.mp4" type="video/mp4">
+        Seu navegador não consegue reproduzir o vídeo. <a href="beto-pescador.mp4">Abra o arquivo MP4</a>.
+      </video>
+    </div>
+  </section>
+
+  <section class="sec epigraph">
+    <blockquote>“A terra é nossa e não abrimos mão dela.”</blockquote>
+    <cite>Lema coletivo citado nos registros fornecidos para a homenagem</cite>
+  </section>
+
+  <section class="sec">
+    <h2>Seis verbos que definem quem Beto é</h2>
+    <p class="measure">A grandeza de Beto Pescador não está apenas nos cargos que ocupou — AMPCV, MONAPE e CONFREM —, mas no jeito como coloca o corpo, a escuta e a palavra em movimento em cada etapa da vida comunitária.</p>
+
+    <div class="verbs-grid">
+      <div class="verb-item teal">
+        <h3>Organizar</h3>
+        <p>Especialista em Negociação e Gestão de Conflito Organizacional, transforma divergências em pactos concretos. Construiu junto aos prainheiros o regulamento de uso da terra, articulando pescadores, moradores e famílias para que ninguém ficasse para trás na definição de como morar, pescar e receber visitantes.</p>
+      </div>
+
+      <div class="verb-item amber">
+        <h3>Liderar</h3>
+        <p>Liderança que escuta antes de falar e representa sem se afastar da areia. Presidiu a Associação dos Moradores da Prainha do Canto Verde (AMPCV), coordenou o Movimento Nacional dos Pescadores (MONAPE) e levou a voz da pesca artesanal para a CONFREM e para fóruns latino-americanos.</p>
+      </div>
+
+      <div class="verb-item teal">
+        <h3>Gerir</h3>
+        <p>Tecnólogo em Gestão Ambiental, une o saber tradicional do mar ao rigor técnico. Atuou no Conselho e no Plano de Manejo da RESEX Prainha do Canto Verde (29.804,99 ha), articulando com o ICMBio a gestão compartilhada entre pesca artesanal, moradia digna e turismo comunitário.</p>
+      </div>
+
+      <div class="verb-item amber">
+        <h3>Resistir</h3>
+        <p>Diante da especulação imobiliária e da pesca predatória, manteve serenidade e firmeza. Em 25 de abril de 2011, integrou a comissão da AMPCV junto à Ministra Izabella Teixeira para entregar dossiês e cobrar celeridade na expedição do CCDRU da reserva.</p>
+      </div>
+
+      <div class="verb-item teal">
+        <h3>Esperançar</h3>
+        <p>Nunca se contentou em apenas denunciar: sempre apontou caminhos possíveis. Ao valorizar o apoio da Arquidiocese de Fortaleza e a visibilidade na mídia, apostou na autoestima do povo prainheiro para que cada criança já nasça reconhecendo o valor do próprio chão.</p>
+      </div>
+
+      <div class="verb-item amber">
+        <h3>Celebrar</h3>
+        <p>Herdeiro da força e da generosidade de sua mãe, a liderança comunitária Dona Veinha, e de seu pai, José Firmino (Pilé), Beto celebra a vida em comunidade: das conquistas internacionais do turismo solidário (Prêmio TO DO! 99) à alegria de contar a própria história e reconhecer quem caminhou ao seu lado.</p>
+      </div>
+    </div>
+
+    <div class="edu-strip">
+      <div>
+        <span class="edu-label">Formação superior</span>
+        <p class="edu-title">Tecnólogo em Gestão Ambiental</p>
+      </div>
+      <div>
+        <span class="edu-label">Especialização</span>
+        <p class="edu-title">Negociação e Gestão de Conflito Organizacional</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <figure class="editorial-fig">
+      <div class="fig-title">Organizar e gerir, para Beto, começa no gesto diário de cuidar da rede e do barco</div>
+      <div class="img-wrap">
+        <img src="ilustracao-2.jpg" loading="lazy" alt="Rede de pesca artesanal e cordas enroladas sobre casco de madeira de uma jangada na praia ao entardecer">
+      </div>
+      <figcaption>Cena editorial ilustrativa dos apetrechos da pesca artesanal. Na trajetória de Beto Pescador, o cuidado técnico e o afeto pela cultura do mar sempre caminharam juntos.</figcaption>
+    </figure>
+  </section>
+
+  <section class="sec">
+    <h2>Na própria voz de Beto</h2>
+    <p class="measure">Em outubro de 2011, ao falar à equipe do <em>Globo Ecologia</em>, Beto revelou como os gestos de organizar, gerir, esperançar e celebrar se misturam no dia a dia da comunidade.</p>
+
+    <div class="quotes-split">
+      <div class="quote-item">
+        <p class="quote-topic">Organizar e gerir o território comum</p>
+        <blockquote>“Agora a comunidade tem o direito de morar. Em parceria com o ICMBio a gente vem tentando solucionar estes problemas de como organizar o desenvolvimento da comunidade, na pesca e no turismo, com soluções de como melhor distribuir as terras para moradia. Esse foi um dos grandes ganhos. […]”</blockquote>
+        <cite>Beto Lima — Rede Globo / Globo Ecologia, out. 2011</cite>
+      </div>
+
+      <div class="quote-item secondary">
+        <p class="quote-topic">Esperançar e celebrar a autoestima coletiva</p>
+        <blockquote>“Esse núcleo recebeu o apoio da Arquidiocese de Fortaleza e da mídia, pois várias matérias de jornal e TV ajudaram a levantar a autoestima da população. Isso tem nos ajudado a mostrar que o nosso trabalho é reconhecido pelas outras pessoas do país e colabora para mantermos nosso modo de vida.”</blockquote>
+        <cite>Beto Lima — Rede Globo / Globo Ecologia, out. 2011</cite>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <h2>O caminho percorrido, gesto a gesto</h2>
+    <p class="measure">Cada marco histórico da Prainha do Canto Verde carrega a marca pessoal de Beto — sempre em diálogo com a comunidade, a família e as parcerias que soube cultivar.</p>
+
+    <div class="timeline">
+      <div class="tl-row">
+        <div class="tl-year">Raízes</div>
+        <div class="tl-verb warm">Celebrar</div>
+        <div class="tl-body">
+          <h3>A liderança de Dona Veinha e os ensinamentos de José Firmino (Pilé)</h3>
+          <p>Criado sob a liderança firme e acolhedora de sua mãe, Dona Veinha, e os ensinamentos de seu pai, José Firmino (Pilé), Beto aprendeu desde cedo — ao lado do irmão Painho — o valor da doação, da solidariedade e do encontro comunitário como base para qualquer liderança verdadeira.</p>
+        </div>
+      </div>
+
+      <div class="tl-row">
+        <div class="tl-year">1999</div>
+        <div class="tl-verb">Organizar · Gerir</div>
+        <div class="tl-body">
+          <h3>Prêmio TO DO! 99 de turismo socialmente responsável</h3>
+          <p>Como presidente da AMPCV, representou o <em>Projeto Turismo pela Comunidade Vitoriana de Prainha do Canto Verde</em> ao lado de René Schärer (cofundador suíço do Instituto Terramar), na premiação concedida pela organização alemã <em>Studienkreis für Tourismus und Entwicklung</em>.</p>
+        </div>
+      </div>
+
+      <div class="tl-row">
+        <div class="tl-year">05 jun. 2009</div>
+        <div class="tl-verb warm">Resistir</div>
+        <div class="tl-body">
+          <h3>Criação da RESEX Prainha do Canto Verde</h3>
+          <p>O Decreto Federal s/n consolidou décadas de luta coletiva, garantindo 29.804,99 hectares de mar, dunas e restinga protegidos para o modo de vida tradicional dos prainheiros e prainheiras.</p>
+        </div>
+      </div>
+
+      <div class="tl-row">
+        <div class="tl-year">25 abr. 2011</div>
+        <div class="tl-verb">Liderar · Resistir</div>
+        <div class="tl-body">
+          <h3>Audiência com a Ministra do Meio Ambiente</h3>
+          <p>Beto integrou a comissão da AMPCV recebida por Izabella Teixeira, entregando dossiês e cobrando celeridade na expedição do Contrato de Concessão de Direito Real de Uso (CCDRU).</p>
+        </div>
+      </div>
+
+      <div class="tl-row">
+        <div class="tl-year">Out. 2011</div>
+        <div class="tl-verb warm">Esperançar</div>
+        <div class="tl-body">
+          <h3>Registro nacional no Globo Ecologia</h3>
+          <p>Com fala firme e generosa, apresentou ao país o regulamento comunitário de uso da terra e celebrou o reconhecimento externo como força para manter viva a identidade da vila.</p>
+        </div>
+      </div>
+
+      <div class="tl-row">
+        <div class="tl-year">Gestão</div>
+        <div class="tl-verb">Gerir · Liderar</div>
+        <div class="tl-body">
+          <h3>Plano de Manejo e representação na CONFREM</h3>
+          <p>Como conselheiro e representante da CONFREM, ajudou a estruturar as diretrizes de manejo territorial e proteção dos recursos pesqueiros em diálogo permanente com o ICMBio.</p>
+        </div>
+      </div>
+
+      <div class="tl-row">
+        <div class="tl-year">Dez. 2024</div>
+        <div class="tl-verb warm">Celebrar</div>
+        <div class="tl-body">
+          <h3>Protagonista em “O Oceano Começa Aqui”</h3>
+          <p>No 9º episódio da série do <em>Diário do Nordeste</em>, Beto compartilhou sua história e reafirmou a alegria de pertencer e cuidar do oceano e da Prainha do Canto Verde.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="edu-strip">
+      <div>
+        <span class="edu-label">Formação superior</span>
+        <p class="edu-title">Tecnólogo em Gestão Ambiental</p>
+      </div>
+      <div>
+        <span class="edu-label">Especialização</span>
+        <p class="edu-title">Negociação e Gestão de Conflito Organizacional</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <figure class="editorial-fig">
+      <div class="fig-title">O valor de unir saberes e pessoas</div>
+      <div class="img-wrap">
+        <img src="beto-retrato-2022.jpg" alt="Retrato de Beto Pescador, de camisa vermelha." loading="lazy">
+      </div>
+      <figcaption>Beto em 2022. Fotografia: <a href="https://brasil.oceana.org/blog/fortaleza-acolhe-2a-rodada-de-oficinas-para-construcao-de-uma-nova-legislacao-pesqueira-nacional/" target="_blank" rel="noopener">Nathalia Carvalho/Oceana</a>.</figcaption>
+    </figure>
+  </section>
+
+  <section class="sec">
+    <div class="family-split">
+      <div>
+        <h2>Onde tudo começa</h2>
+        <p>A força de Beto nasce dentro de casa: da liderança comunitária de sua mãe, Dona Veinha, e da herança solidária de seu pai, José Firmino (Pilé). Nos registros afetivos da comunidade, essa raiz aparece no coração generoso e na capacidade de ensinar pelo exemplo.</p>
+      </div>
+      <div class="family-quote">
+        <blockquote>“Aos meus irmãos e irmãs […] em especial a esses dois últimos, Painho e Beto, que seguem na linha de meu pai sendo lideranças comunitárias e meus mestres na doação em busca de um mundo mais justo e mais solidário.”</blockquote>
+        <cite>Márcia Ribeiro de Lima — Memorial de Canto Verde, UFC</cite>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <h2>Fontes e referências</h2>
+    <ol class="sources-list">
+      <li>Instituto Chico Mendes de Conservação da Biodiversidade (ICMBio). <a href="https://www.gov.br/icmbio/pt-br/assuntos/unidade-de-conservacao/unidades-de-biomas/marinho/lista-de-ucs/resex-prainha-do-canto-verde" target="_blank" rel="noopener noreferrer">RESEX Prainha do Canto Verde — dados oficiais da unidade (29.804,99 ha)</a> e <a href="https://www.gov.br/icmbio/pt-br/assuntos/unidade-de-conservacao/unidades-de-biomas/marinho/lista-de-ucs/resex-prainha-do-canto-verde/arquivos/PM_Resex_Prainha__compressed.pdf" target="_blank" rel="noopener noreferrer">Plano de Manejo da RESEX Prainha do Canto Verde (Decreto s/n de 05/06/2009)</a>.</li>
+      <li>Diário do Nordeste (dez. 2024). <a href="https://diariodonordeste.verdesmares.com.br/ceara/serie-o-oceano-comeca-aqui-traz-historias-da-praia-do-canto-verde-em-beberibe-1.3595049" target="_blank" rel="noopener noreferrer">Série O Oceano Começa Aqui traz histórias da Praia do Canto Verde em Beberibe</a> (9º episódio protagonizado por Beto Lima).</li>
+      <li>Centro Afro Bogotá. <a href="https://centroafrobogota.org/media/com_dpattachments/attachments/com_content.article/Taller-latinoamericano-de-pesca-artesanal.pdf" target="_blank" rel="noopener noreferrer">Taller Latinoamericano de Pesca Artesanal</a> (registro de José Alberto Ribeiro de Lima — MONAPE, Prainha do Canto Verde).</li>
+      <li>Socioeco.org / Ficha de premiação TO DO! 99. <a href="https://www.socioeco.org/bdf_fiche-document-920_pt.html" target="_blank" rel="noopener noreferrer">Prainha do Canto Verde (Ceará — Brasil) — Contest Socially Responsible Tourism</a>.</li>
+      <li>Universidade Federal do Ceará (UFC) — Repositório Institucional. <a href="https://repositorio.ufc.br/bitstream/riufc/39491/3/2018_tese_sdcoelho.pdf" target="_blank" rel="noopener noreferrer">Tese sobre Turismo Comunitário e RESEX Prainha do Canto Verde</a> (menção ao Prêmio TO DO! 99 concedido pelo Studienkreis).</li>
+      <li>Registros fornecidos para esta homenagem: formação acadêmica de Beto Lima (Tecnólogo em Gestão Ambiental e Especialista em Negociação e Gestão de Conflito Organizacional), referência à liderança de sua mãe, Dona Veinha, citações em <em>Rede Globo / Globo Ecologia</em> (out. 2011), audiência da AMPCV com a Ministra Izabella Teixeira (25 abr. 2011) e dedicatória de Márcia Ribeiro de Lima no <em>Memorial de Canto Verde</em> (UFC).</li>
+    <li>Oceana Brasil (2023). <a href="https://brasil.oceana.org/blog/so-organizados-seremos-ouvidos-e-teremos-o-espaco-merecido/" target="_blank" rel="noopener">Entrevista com Beto Lima</a> — o início na pesca aos oito anos, os saberes e a organização. Fotografia: Andressa Anholete.</li>
+<li>Oceana Brasil (2022). <a href="https://brasil.oceana.org/blog/fortaleza-acolhe-2a-rodada-de-oficinas-para-construcao-de-uma-nova-legislacao-pesqueira-nacional/" target="_blank" rel="noopener">Oficina sobre legislação pesqueira</a> — participação de Beto e fotografia de Nathalia Carvalho.</li>
+<li>Ministério da Cultura (2026). <a href="https://www.gov.br/cultura/pt-br/centrais-de-conteudo/publicacoes/seminario-internacional-culturas-tradicionais-e-populares-e-justica-climatica-dialogos-globais-e-conhecimentos-locais/web3-seminario-internacional-culturas-tradicionais-e-populares-e-justica-climatica-1" target="_blank" rel="noopener">Escola das Marés e das Águas</a>, capítulo em publicação sobre culturas tradicionais — depoimento de Beto e formação em Gestão Ambiental.</li>
+<li>Studienkreis für Tourismus und Entwicklung. <a href="https://www.todo-contest.org/site/assets/files/1955/prainha-preis.pdf" target="_blank" rel="noopener">Parecer do TO DO! 99</a> — reconhecimento ao projeto comunitário representado por Beto e René Schärer, não prêmio individual.</li>
+</ol>
+  </section>
+
+<footer class="tribute-footer">
+  <h2>Viva Beto!</h2>
+  <p>Esta homenagem celebra a pessoa, seus saberes e a vida que continua a construir.</p>
+  <p class="footer-note">Fotografias creditadas a Oceana e seus fotógrafos. As cenas de pesca ilustrativas são identificadas como tais. Formação em Negociação e Gestão de Conflito Organizacional e registros familiares conforme informações fornecidas para a homenagem.</p>
+</footer>
+</main>
+
+</body>
+</html>
