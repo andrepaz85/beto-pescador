@@ -575,9 +575,19 @@ video{display:block;width:100%;height:auto;aspect-ratio:9/16;background:#102d34}
 @media(max-width:760px){.archive-grid,.archive-photo{grid-template-columns:minmax(0,1fr)}.archive-card{padding-top:16px}.archive-photo{margin-top:24px;padding:18px}.archive-photo figure{max-width:440px;margin-inline:auto}.hero-sub-link{display:flex;margin:8px 0 0}.archive-video{border-radius:6px}}
 @media print{.archive-video,.hero-sub-link{display:none}}
 
+
+.tribute-nav{display:flex;gap:6px;justify-content:center;margin:0 calc(-1 * var(--pad-x));padding:8px var(--pad-x);background:#0b252c;border-bottom:1px solid #32515a;position:sticky;top:0;z-index:10}
+.tribute-nav a{color:#d6e7eb;padding:10px 22px;border-radius:6px;text-decoration:none;font-size:14px;font-weight:700;min-height:44px}
+.tribute-nav a[aria-current="page"]{background:#f1c886;color:#0b252c}
+.archive-callout{background:#eff5f3;border-left:3px solid var(--accent);padding:clamp(20px,4vw,35px);margin:18px 0 0;display:flex;align-items:center;justify-content:space-between;gap:22px}
+.archive-callout p{max-width:52ch;margin:0}
+.archive-callout .archive-button{background:var(--accent-text);color:white;flex-shrink:0}
+@media(max-width:760px){.archive-callout{display:block}.archive-callout .archive-button{margin-top:16px;display:flex}.tribute-nav a{flex:1;text-align:center}}
+@media print{.tribute-nav{display:none}}
 </style>
 </head>
 <body>
+<nav class="tribute-nav" aria-label="Navegação da homenagem"><a href="./" aria-current="page">Homenagem</a><a href="videos.html">Vídeos <span aria-hidden="true">→</span></a></nav>
 
 <header class="hero">
   <div class="hero-inner">
@@ -586,7 +596,7 @@ video{display:block;width:100%;height:auto;aspect-ratio:9/16;background:#102d34}
       <h1>Beto Pescador<span class="hero-title-line">A sabedoria de navegar</span></h1>
       <p class="deck">José Alberto Ribeiro de Lima. Tecnólogo em Gestão Ambiental, especialista em Negociação e Gestão de Conflito Organizacional, pescador e liderança. Uma homenagem à sua inteligência, à sua coragem e ao seu jeito de unir pessoas.</p>
       <a class="watch-link" href="#filme">Assistir à homenagem</a>
-      <a class="hero-sub-link" href="#registros-originais">Ouvir o próprio Beto</a>
+      <a class="hero-sub-link" href="videos.html">Ouvir o próprio Beto</a>
     </div>
     <figure class="hero-figure">
       <div class="img-wrap"><img src="beto-retrato.jpg" alt="Retrato de Beto Pescador, de camisa azul clara, olhando para a frente." width="2560" height="1704" fetchpriority="high"></div>
@@ -616,25 +626,9 @@ video{display:block;width:100%;height:auto;aspect-ratio:9/16;background:#102d34}
   <section class="sec archive-section" id="registros-originais" aria-labelledby="archive-title">
     <p class="section-kicker">Memória em movimento</p>
     <h2 id="archive-title">Beto, por ele mesmo</h2>
-    <p class="archive-intro">Além da homenagem narrada, dois registros públicos guardam a voz de Beto, sua maneira de explicar o mundo e sua habilidade de dialogar com pessoas de diferentes lugares.</p>
-    <div class="archive-grid">
-      <article class="archive-card">
-        <p class="archive-meta">16 de dezembro de 2024 · Diário do Nordeste</p>
-        <h3>Beto e a sabedoria da Prainha do Canto Verde</h3>
-        <div class="archive-video">
-          <iframe src="https://www.youtube-nocookie.com/embed/hXHcMcI4dlU?rel=0" title="Beto e a sabedoria da Prainha do Canto Verde — Diário do Nordeste" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" allowfullscreen></iframe>
-        </div>
-        <p>Em entrevista para a série <em>O Oceano Começa Aqui</em>, Beto é o protagonista. Ele compartilha experiências, seu olhar sobre a pesca e a responsabilidade com quem vem depois.</p>
-        <a class="archive-button" href="https://www.youtube.com/watch?v=hXHcMcI4dlU" target="_blank" rel="noopener noreferrer">Assistir no YouTube ↗</a>
-        <p class="archive-source">Vídeo original do Diário do Nordeste. <a href="https://diariodonordeste.verdesmares.com.br/ceara/serie-o-oceano-comeca-aqui-traz-historias-da-praia-do-canto-verde-em-beberibe-1.3595049" target="_blank" rel="noopener noreferrer">Reportagem e contexto</a>.</p>
-      </article>
-      <article class="archive-card">
-        <p class="archive-meta">17 de junho de 2019 · Câmara dos Deputados · 3min16s</p>
-        <h3>A voz de Beto em Brasília</h3>
-        <p>Em audiência pública sobre povos e comunidades tradicionais, José Alberto se apresenta como pescador e representante do MPP e da CONFREM. Sua fala revela a confiança em encontrar caminhos mesmo nos momentos difíceis.</p>
-        <a class="archive-button" href="https://www.camara.leg.br/evento-legislativo/55936?a=77523&amp;crawl=no&amp;t=1560787761403&amp;trechosOrador=" target="_blank" rel="noopener noreferrer">Assistir ao trecho oficial ↗</a>
-        <p class="archive-source">Se o trecho não iniciar automaticamente, busque por José Alberto na lista de oradores do <a href="https://www.camara.leg.br/evento-legislativo/55936" target="_blank" rel="noopener noreferrer">portal da audiência</a>. O <a href="https://escriba.camara.leg.br/escriba-servicosweb/pdf/55936#page=25" target="_blank" rel="noopener noreferrer">registro taquigráfico da fala</a> também está disponível.</p>
-      </article>
+    <div class="archive-callout">
+      <p>Sete registros audiovisuais reunidos por tema, com acesso aos trechos em que Beto fala: entrevistas, audiências públicas, campanhas e formação.</p>
+      <a class="archive-button" href="videos.html">Abrir acervo de vídeos →</a>
     </div>
     <div class="archive-photo">
       <figure>
@@ -849,7 +843,7 @@ video{display:block;width:100%;height:auto;aspect-ratio:9/16;background:#102d34}
 <li>Oceana Brasil (2022). <a href="https://brasil.oceana.org/blog/fortaleza-acolhe-2a-rodada-de-oficinas-para-construcao-de-uma-nova-legislacao-pesqueira-nacional/" target="_blank" rel="noopener">Oficina sobre legislação pesqueira</a> — participação de Beto e fotografia de Nathalia Carvalho.</li>
 <li>Ministério da Cultura (2026). <a href="https://www.gov.br/cultura/pt-br/centrais-de-conteudo/publicacoes/seminario-internacional-culturas-tradicionais-e-populares-e-justica-climatica-dialogos-globais-e-conhecimentos-locais/web3-seminario-internacional-culturas-tradicionais-e-populares-e-justica-climatica-1" target="_blank" rel="noopener">Escola das Marés e das Águas</a>, capítulo em publicação sobre culturas tradicionais — depoimento de Beto e formação em Gestão Ambiental.</li>
 <li>Studienkreis für Tourismus und Entwicklung. <a href="https://www.todo-contest.org/site/assets/files/1955/prainha-preis.pdf" target="_blank" rel="noopener">Parecer do TO DO! 99</a> — reconhecimento ao projeto comunitário representado por Beto e René Schärer, não prêmio individual.</li>
-<li>Câmara dos Deputados. <a href="https://www.camara.leg.br/evento-legislativo/55936?a=77523&amp;crawl=no&amp;t=1560787761403&amp;trechosOrador=" target="_blank" rel="noopener noreferrer">Fala de José Alberto — 17/06/2019</a>, trecho de 3min16s e notas taquigráficas.</li>
+<li>Câmara dos Deputados. <a href="https://www.youtube.com/watch?v=3brGKL2kaD4&amp;t=10200s" target="_blank" rel="noopener noreferrer">Fala de José Alberto — 17/06/2019</a>, trecho de 3min16s e notas taquigráficas.</li>
 <li>CPP Nacional (16/10/2026). <a href="https://cppnacional.org.br/2026/10/16/do-delta-do-parnaiba-para-o-brasil-pescadoras-e-pescadores-protagonizam-a-construcao-do-plano-nacional-de-recuperacao-do-camurupim/" target="_blank" rel="noopener noreferrer">Oficina do Plano de Recuperação do Camurupim</a> — depoimento de Beto e fotografia de Luciano Galeno, reproduzida sob licença CC BY-NC-ND 4.0.</li>
 <li>Globo Ecologia (outubro de 2011). <a href="https://redeglobo.globo.com/globoecologia/noticia/2011/10/mudancas-na-prainha-do-canto-verde-apos-gravacao-do-globo-ecologia.html" target="_blank" rel="noopener noreferrer">Entrevista sobre a Prainha do Canto Verde</a>, com falas de Beto.</li>
 </ol>
@@ -858,7 +852,7 @@ video{display:block;width:100%;height:auto;aspect-ratio:9/16;background:#102d34}
 <footer class="tribute-footer">
   <h2>Viva Beto!</h2>
   <p>Esta homenagem celebra a pessoa, seus saberes e a vida que continua a construir.</p>
-  <p class="footer-note">Fotografias creditadas à Oceana e ao CPP Nacional e seus fotógrafos. O vídeo de terceiros foi incorporado pelo player original, sem alteração. As cenas de pesca ilustrativas são identificadas como tais. Formação em Negociação e Gestão de Conflito Organizacional e registros familiares conforme informações fornecidas para a homenagem.</p>
+  <p class="footer-note">Fotografias creditadas à Oceana e ao CPP Nacional e seus fotógrafos. Os vídeos de terceiros estão na aba de acervo, incorporados pelos players originais, sem alteração. As cenas de pesca ilustrativas são identificadas como tais. Formação em Negociação e Gestão de Conflito Organizacional e registros familiares conforme informações fornecidas para a homenagem.</p>
 </footer>
 </main>
 
